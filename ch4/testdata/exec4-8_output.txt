@@ -1,0 +1,6 @@
+type	count
+Control	3
+Letter	93
+Punct	4
+Space	19
+Symbol	2

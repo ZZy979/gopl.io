@@ -1,0 +1,7 @@
+type	count
+Control	1684
+Letter	55239
+Number	157
+Punct	3403
+Space	12463
+Symbol	20

@@ -1,4 +1,4 @@
-
+rune	count
 ' '	19
 '!'	1
 '.'	2
@@ -42,9 +42,9 @@
 '！'	1
 '🌎'	1
 '😀'	1
+
+len	count
 1	112
 2	2
 3	5
 4	2
-len	count
-rune	count

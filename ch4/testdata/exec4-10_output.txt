@@ -1,0 +1,36 @@
+Less than a month
+#82663  2026-10-28  jtorvald encoding/gob: Decoder overflows the stack on deeply nes
+#82616  2026-10-27  jtorvald encoding/base32: decoder accepts trailing data after pa
+
+Less than a year
+#81033  2026-08-23   itchyny encoding/json: Decoder.More reports a SyntaxError inste
+#81050  2026-08-24 adamroyjo encoding/json: fmt.Print representation of json.RawMess
+#80270  2026-07-06    iandyh encoding/json: Unmarshal into any is slower with jsonv2
+#80885  2026-08-14  thepudds encoding/json/v2: possibly clarify retention prohibitio
+#80116  2026-06-23     dsnet encoding/json/v2: WithinArshalCall check does not work 
+#80115  2026-06-23     dsnet encoding/json/jsontext: make trailing comma error more 
+#81062  2026-08-24 IBlackVoi encoding/json: Unmarshal leaves ±Inf in the destination
+#77642  2026-02-16      gaaf encoding/json/v2: performance regression when umarshall
+#79604  2026-05-21 gopherbot x/tools/gopls: syscall.StartProcess stuck after 18 minu
+#79149  2026-05-01 cagedmant x/build/cmd/gomote: failure when creating gotip-windows
+#76406  2025-11-21 aclements encoding/json/v2: working group meeting minutes
+
+More than a year
+#71475  2025-01-29  oiweiwei encoding/json: improve decoder alloc count
+#43513  2021-01-05 Alexander proposal: encoding/json/v2, encoding/json/jsontext: add
+#67525  2024-05-20 mateusz83 encoding/json: don't silently ignore errors from (*Deco
+#56733  2022-11-14 rolandsho proposal: encoding/json/jsontext: add WithByteLimit and
+#65691  2024-02-13  Merovius encoding/xml: Decoder does not reject xml-ProcInst prec
+#71618  2025-02-07  romshark image/jpeg: improve decoder performance by ~12%
+#27179  2018-08-23  lavalamp encoding/json/v2: support preservation of object key or
+#6647   2013-10-23   btracey x/pkgsite: display type kind of each named type
+#73457  2025-04-21 torbensch proposal: encoding/json/v2: MarshalFunc with reflect.Ty
+#26946  2018-08-12    deuill encoding/json: clarify what happens when unmarshaling i
+#75475  2025-09-15  falco467 proposal: encoding/json/jsontext: add Encoder.Flush met
+#28143  2018-10-11    arp242 proposal: encoding/json: add "readonly" tag
+#61627  2023-07-28    nabice x/tools/gopls: feature: CLI syntax for renaming by iden
+#34564  2019-09-27  mdempsky go/internal/gcimporter: single source of truth for deco
+#71664  2025-02-11     dsnet proposal: encoding/json/v2: add support for user-define
+#65873  2024-02-22   mrwonko proposal: encoding/json: iter.Seq marshal support
+#29750  2019-01-15  jacoelho cmd/vet: stdmethods check gets confused if run on a pac
+

@@ -1,0 +1,6 @@
+apple	3
+banana	2
+cherry	1
+lemon	1
+orange	1
+strawberry	1

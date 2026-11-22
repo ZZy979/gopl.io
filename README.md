@@ -94,17 +94,28 @@ $ go test -v ch1
 
 ### 第4章 复合类型
 * [gopl.io/ch4/sha256](ch4/sha256/main.go) SHA256摘要
+* [gopl.io/ch4/exec4-1](ch4/exec4-1/diff.go) 练习4.1
+* [gopl.io/ch4/exec4-2](ch4/exec4-2/main.go) 练习4.2
 * [gopl.io/ch4/rev](ch4/rev/main.go) 反转切片元素
 * [gopl.io/ch4/append](ch4/append/main.go) append函数实现
 * [gopl.io/ch4/nonempty](ch4/nonempty/main.go) 删除切片中的空串
+* [gopl.io/ch4/exec4-3](ch4/exec4-3/reverse.go) 练习4.3
+* [gopl.io/ch4/exec4-4](ch4/exec4-4/rotate.go) 练习4.4
+* [gopl.io/ch4/exec4-5](ch4/exec4-5/unique.go) 练习4.5
+* [gopl.io/ch4/exec4-6](ch4/exec4-6/squash.go) 练习4.6
+* [gopl.io/ch4/exec4-7](ch4/exec4-7/reverse.go) 练习4.7
 * [gopl.io/ch4/dedup](ch4/dedup/main.go) 去除重复的行
 * [gopl.io/ch4/charcount](ch4/charcount/main.go) 字符出现次数
 * [gopl.io/ch4/graph](ch4/graph/main.go) 有向图邻接表
+* [gopl.io/ch4/exec4-8](ch4/exec4-8/main.go) 练习4.8
+* [gopl.io/ch4/exec4-9](ch4/exec4-9/wordfreq.go) 练习4.9
 * [gopl.io/ch4/treesort](ch4/treesort/sort.go) 用二叉树实现插入排序
 * [gopl.io/ch4/embed](ch4/embed/main.go) 结构体嵌入
 * [gopl.io/ch4/movie](ch4/movie/main.go) JSON编码和解码
 * [gopl.io/ch4/github](ch4/github/search.go) GitHub Issue查询函数
 * [gopl.io/ch4/issues](ch4/issues/main.go) GitHub Issue查询-文本表格
+* [gopl.io/ch4/exec4-10](ch4/exec4-10/main.go) 练习4.10
+* [gopl.io/ch4/xkcd](ch4/xkcd/main.go) 练习4.12
 * [gopl.io/ch4/issuesreport](ch4/issuesreport/main.go) GitHub Issue查询-文本模板
 * [gopl.io/ch4/issueshtml](ch4/issueshtml/main.go) GitHub Issue查询-HTML模板
 * [gopl.io/ch4/autoescape](ch4/autoescape/main.go) HTML自动转义

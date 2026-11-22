@@ -1,0 +1,41 @@
+successfully loaded index file, total number of comics: 3326
+5 results
+URL: https://xkcd.com/1/
+Title: Barrel - Part 1
+Transcript:
+[[A boy sits in a barrel which is floating in an ocean.]]
+Boy: I wonder where I'll float next?
+[[The barrel drifts into the distance. Nothing else can be seen.]]
+{{Alt: Don't we all.}}
+
+URL: https://xkcd.com/11/
+Title: Barrel - Part 2
+Transcript:
+[[A boy sits in a barrel which is floating in an ocean.]]
+Boy: None of the places i floated had mommies.
+{{Alt: Awww.}}
+
+URL: https://xkcd.com/22/
+Title: Barrel - Part 3
+Transcript:
+[[Large vortex, spinning water covers the whole panel. A boy in a floating barrel is near the edge, apparently about to be sucked in.]]
+Boy: Wow!
+{{alt text: A whirlpool!}}
+
+URL: https://xkcd.com/25/
+Title: Barrel - Part 4
+Transcript:
+[[The barrel is shown, floating sideways in a choppy sea. The boy can not be seen]]
+{{title text: :( }}
+
+URL: https://xkcd.com/31/
+Title: Barrel - Part 5
+Transcript:
+[[Boy floating on barrel in ocean]]
+[[Zoomed out view of boy floating on barrel in ocean]]
+[[Ferret with airplane wings and tail above the ocean]]
+[[The empty ocean]]
+[[Flying ferret carrying the boy to safety]]
+[[Ocean with ferret carrying boy in distance, sun on the horizon]]
+{{title text: Too good not to happen.}}
+
