@@ -119,3 +119,22 @@ $ go test -v ch1
 * [gopl.io/ch4/issuesreport](ch4/issuesreport/main.go) GitHub Issue查询-文本模板
 * [gopl.io/ch4/issueshtml](ch4/issueshtml/main.go) GitHub Issue查询-HTML模板
 * [gopl.io/ch4/autoescape](ch4/autoescape/main.go) HTML自动转义
+
+### 第5章 函数
+* [gopl.io/ch5/findlinks1](ch5/findlinks1/main.go) 查找超链接1
+* [gopl.io/ch5/outline](ch5/outline/main.go) 打印HTML树结构
+* [gopl.io/ch5/findlinks2](ch5/findlinks2/main.go) 查找超链接2
+* [gopl.io/ch5/wait](ch5/wait/wait.go) 等待服务器响应
+* [gopl.io/ch5/outline2](ch5/outline2/outline.go) 打印HTML树结构2
+* [gopl.io/ch5/squares](ch5/squares/main.go) 打印平方数
+* [gopl.io/ch5/toposort](ch5/toposort/main.go) 拓扑排序
+* [gopl.io/ch5/links](ch5/links/links.go) 链接提取函数
+* [gopl.io/ch5/findlinks3](ch5/findlinks3/findlinks.go) 查找超链接3
+* [gopl.io/ch5/sum](ch5/sum/main.go) 变参求和函数
+* [gopl.io/ch5/title1](ch5/title1/title.go) 打印HTML标题1
+* [gopl.io/ch5/title2](ch5/title2/title.go) 打印HTML标题2
+* [gopl.io/ch5/trace](ch5/trace/main.go) 跟踪函数调用
+* [gopl.io/ch5/fetch](ch5/fetch/main.go) 获取URL
+* [gopl.io/ch5/defer1](ch5/defer1/defer.go) panic示例1
+* [gopl.io/ch5/defer2](ch5/defer2/defer.go) panic示例2
+* [gopl.io/ch5/title3](ch5/title3/title.go) 打印HTML标题3

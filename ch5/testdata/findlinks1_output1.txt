@@ -1,0 +1,3 @@
+interests/shouting.html
+interests/sleeping.html
+interests/eating.html
