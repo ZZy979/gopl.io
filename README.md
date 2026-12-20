@@ -138,3 +138,9 @@ $ go test -v ch1
 * [gopl.io/ch5/defer1](ch5/defer1/defer.go) panic示例1
 * [gopl.io/ch5/defer2](ch5/defer2/defer.go) panic示例2
 * [gopl.io/ch5/title3](ch5/title3/title.go) 打印HTML标题3
+
+### 第6章 方法
+* [gopl.io/ch6/geometry](ch6/geometry/geometry.go) 简单平面几何库
+* [gopl.io/ch6/urlvalues](ch6/urlvalues/main.go) 使用`url.Values`
+* [gopl.io/ch6/coloredpoint](ch6/coloredpoint/main.go) 结构体嵌入示例
+* [gopl.io/ch6/intset](ch6/intset/intset.go) 位向量
